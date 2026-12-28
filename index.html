@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,9 +21,802 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body class="bg-[#F8F7F4] text-[#171715] antialiased selection:bg-[#1F332B] selection:text-[#F8F7F4]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div class="site-shell">
+      <!-- Top Bar (strict 3-zone contract) -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand-wordmark">H F Interior &amp; Architect</a>
+
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#process">Process</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" class="btn btn-primary header-cta" data-scroll-contact>
+              Book Consultation
+            </button>
+            <button
+              type="button"
+              id="mobile-menu-btn"
+              class="mobile-menu-btn"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+              aria-label="Open navigation menu"
+            >
+              <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="17" x2="20" y2="17"></line>
+              </svg>
+              <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" hidden>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+          <button type="button" class="btn btn-primary mobile-nav-cta" data-scroll-contact>
+            Book Consultation
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Split-Screen Editorial Hero -->
+        <section id="top" class="hero-section">
+          <div class="container hero-container">
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="hero-kicker">
+                  Est. 2007 <span class="sep" aria-hidden="true">·</span>
+                  <span>Panchsheel Greens 2,</span>
+                  <span class="nowrap">Greater Noida West</span>
+                </p>
+
+                <h1 class="hero-title">
+                  Architectural interiors built for how you actually live.
+                </h1>
+
+                <p class="hero-lead">
+                  From complete 2BHK–4BHK home interiors and modular kitchens to custom
+                  carpentry and office fit-outs, our studio manages drawings, materials,
+                  and on-site execution under one roof.
+                </p>
+
+                <div class="hero-actions">
+                  <button type="button" class="btn btn-primary btn-lg" data-scroll-contact>
+                    Book Free Consultation
+                  </button>
+                  <a href="tel:+919999026560" class="btn btn-outline btn-lg tabular-nums">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                    +91 99990 26560
+                  </a>
+                </div>
+
+                <a
+                  href="https://share.google/gnE7pwIpDWx9PaYv7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link hero-google-link"
+                >
+                  View our Google Business Profile
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="hero-media">
+                <div class="hero-image-frame">
+                  <img
+                    src="./assets/images/hero-living-room.jpg"
+                    alt="Sunlit contemporary living room designed with fluted walnut paneling, honed travertine table, and soft neutral drapery"
+                    loading="eager"
+                    referrerpolicy="no-referrer"
+                    data-fallback-title="H F Interior & Architect"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Full-width 4-column proof strip -->
+            <div class="proof-strip">
+              <div class="proof-item">
+                <span class="proof-value tabular-nums">2007</span>
+                <span class="proof-label">Established in Greater Noida West</span>
+              </div>
+              <div class="proof-item">
+                <span class="proof-value tabular-nums">4.9 / 5</span>
+                <span class="proof-label">150+ client ratings &amp; Google reviews</span>
+              </div>
+              <div class="proof-item">
+                <span class="proof-value">Turnkey</span>
+                <span class="proof-label">Design, carpentry &amp; site execution</span>
+              </div>
+              <div class="proof-item">
+                <span class="proof-value">Delhi NCR</span>
+                <span class="proof-label">Residential &amp; commercial studio</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section border-bottom">
+          <div class="container">
+            <div class="portfolio-header">
+              <div>
+                <p class="section-kicker">Selected Spaces</p>
+                <h2 class="section-title">Residential &amp; commercial studies</h2>
+              </div>
+
+              <div
+                id="portfolio-tabs"
+                class="filter-tabs"
+                role="tablist"
+                aria-label="Filter portfolio by category"
+              >
+                <button type="button" role="tab" aria-selected="true" class="filter-tab is-active" data-category="All">
+                  All
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Living & Dining">
+                  Living &amp; Dining
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Modular Kitchen">
+                  Modular Kitchen
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Bedrooms">
+                  Bedrooms
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Commercial">
+                  Commercial
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Architecture">
+                  Architecture
+                </button>
+              </div>
+            </div>
+
+            <div id="portfolio-grid" class="portfolio-grid" data-testid="portfolio-grid"></div>
+          </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section section-surface border-bottom">
+          <div class="container services-layout">
+            <div class="services-intro">
+              <p class="section-kicker">Studio Capabilities</p>
+              <h2 class="section-title">What we design and execute</h2>
+              <p class="section-lead">
+                Select any service to view material specifications, typical execution
+                timelines, and deliverables included in our itemized BOQ.
+              </p>
+              <div class="services-area">
+                <p class="services-area-label">Serving across</p>
+                <p class="services-area-value">
+                  Greater Noida West · Noida · Ghaziabad · Delhi NCR
+                </p>
+              </div>
+            </div>
+
+            <div id="services-list" class="services-list"></div>
+          </div>
+        </section>
+
+        <!-- Process & Client Reputation -->
+        <section id="process" class="section border-bottom">
+          <div class="container">
+            <div class="process-intro">
+              <p class="section-kicker">How We Work</p>
+              <h2 class="section-title">
+                A structured four-stage workflow from measurement to handover
+              </h2>
+            </div>
+
+            <div class="process-grid">
+              <article class="process-step">
+                <div class="process-step-head">
+                  <span class="process-num tabular-nums">01</span>
+                  <span class="process-duration tabular-nums">Week 1</span>
+                </div>
+                <h3 class="process-title">Site Visit &amp; Discovery</h3>
+                <p class="process-desc">
+                  We inspect the site in person, measure every wall accurately, understand
+                  your storage priorities, and align on a realistic budget range.
+                </p>
+              </article>
+
+              <article class="process-step">
+                <div class="process-step-head">
+                  <span class="process-num tabular-nums">02</span>
+                  <span class="process-duration tabular-nums">Weeks 2 – 3</span>
+                </div>
+                <h3 class="process-title">3D Design &amp; Itemized BOQ</h3>
+                <p class="process-desc">
+                  You review space plans, 3D visual concepts, and actual laminate, veneer,
+                  and stone samples alongside a transparent line-by-line cost sheet.
+                </p>
+              </article>
+
+              <article class="process-step">
+                <div class="process-step-head">
+                  <span class="process-num tabular-nums">03</span>
+                  <span class="process-duration tabular-nums">Weeks 4 – 10</span>
+                </div>
+                <h3 class="process-title">Crafted Execution</h3>
+                <p class="process-desc">
+                  In-house carpenters, electricians, ceiling crews, and finishers execute
+                  to drawing specifications with regular progress photos and site
+                  walk-throughs.
+                </p>
+              </article>
+
+              <article class="process-step">
+                <div class="process-step-head">
+                  <span class="process-num tabular-nums">04</span>
+                  <span class="process-duration tabular-nums">Final Week</span>
+                </div>
+                <h3 class="process-title">Snag Check &amp; Handover</h3>
+                <p class="process-desc">
+                  Every hinge, drawer channel, light switch, and polish corner is inspected
+                  together before final handover so the space is ready to move into.
+                </p>
+              </article>
+            </div>
+
+            <!-- Client Reputation & Google Profile Summary -->
+            <div class="reputation-grid">
+              <div class="reputation-summary">
+                <p class="section-kicker">Client Reputation</p>
+                <div class="rating-lockup">
+                  <span class="rating-score tabular-nums">4.9</span>
+                  <div>
+                    <div class="stars" aria-label="Rated 4.9 out of 5 stars">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <p class="rating-sub">150+ ratings across local listings &amp; Google</p>
+                  </div>
+                </div>
+
+                <a
+                  href="https://share.google/gnE7pwIpDWx9PaYv7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-lg reputation-btn"
+                >
+                  Read Reviews on Google
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="reputation-themes">
+                <article class="theme-card">
+                  <h3>Execution &amp; Carpentry Quality</h3>
+                  <p>
+                    Consistently commended for crisp woodwork finish, clean alignment on
+                    modular cabinets, and durable material selection.
+                  </p>
+                </article>
+                <article class="theme-card">
+                  <h3>Timely, Practical Delivery</h3>
+                  <p>
+                    Homeowners across Greater Noida West note structured supervision and
+                    realistic schedules that respect handover dates.
+                  </p>
+                </article>
+                <article class="theme-card">
+                  <h3>Balanced Aesthetics &amp; Budget</h3>
+                  <p>
+                    Known for translating modern design ideas into functional, livable
+                    layouts without unnecessary cost escalation.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Functional Contact Section -->
+        <section id="contact" class="section section-tinted">
+          <div class="container contact-layout">
+            <div class="contact-left">
+              <p class="section-kicker">Start a Conversation</p>
+              <h2 class="section-title">Speak directly with our studio</h2>
+              <p class="section-lead">
+                Reach us by phone, WhatsApp, or SMS for quick floor-plan queries, or
+                schedule an on-site measurement anywhere in Greater Noida West &amp;
+                Delhi NCR.
+              </p>
+
+              <!-- Direct functional contact buttons -->
+              <div class="contact-buttons-grid">
+                <a href="tel:+919999026560" class="btn btn-primary btn-contact">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    ></path>
+                  </svg>
+                  Call Studio Now
+                </a>
+
+                <a
+                  href="https://wa.me/919999026560?text=Hello%20H%20F%20Interior%20%26%20Architect%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20discuss%20an%20interior%20design%20or%20architecture%20project."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-surface btn-contact"
+                >
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                  WhatsApp Us
+                </a>
+
+                <a
+                  href="sms:+919999026560?body=Hello%20H%20F%20Interior%20%26%20Architect%2C%20please%20call%20me%20back%20regarding%20an%20interior%20design%20inquiry."
+                  class="btn btn-surface btn-contact"
+                >
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                  Send SMS
+                </a>
+
+                <a
+                  href="https://share.google/gnE7pwIpDWx9PaYv7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-surface btn-contact"
+                >
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Get Directions
+                </a>
+              </div>
+
+              <!-- Studio Details & Copy Buttons -->
+              <div class="studio-details">
+                <div class="detail-row">
+                  <div>
+                    <div class="detail-label">Phone &amp; WhatsApp</div>
+                    <a href="tel:+919999026560" class="detail-phone tabular-nums">
+                      +91 99990 26560
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="+91 99990 26560"
+                    aria-label="Copy phone number"
+                  >
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="1"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+
+                <div class="detail-row">
+                  <div>
+                    <div class="detail-label">Studio Address</div>
+                    <p class="detail-text">
+                      A-2, Sector-2, Panchsheel Greens 2<br />
+                      Greater Noida West, Uttar Pradesh 203207
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="A-2, Sector-2, Panchsheel Greens 2, Greater Noida West, Uttar Pradesh 203207, India"
+                    aria-label="Copy studio address"
+                  >
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="1"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+
+                <div class="detail-meta-grid">
+                  <div>
+                    <div class="detail-label">Hours</div>
+                    <p class="detail-text">Opens 10:00 AM daily</p>
+                    <p class="detail-note">
+                      Call ahead to confirm evening or Sunday studio visits
+                    </p>
+                  </div>
+                  <div>
+                    <div class="detail-label">Google Listing</div>
+                    <a
+                      href="https://share.google/gnE7pwIpDWx9PaYv7"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="accent-link"
+                    >
+                      Open verified profile
+                      <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Optional Compact Full-Home Turnkey Budget Guide -->
+              <div class="estimator-wrap">
+                <button
+                  type="button"
+                  id="estimator-toggle"
+                  class="estimator-toggle"
+                  aria-expanded="false"
+                  aria-controls="estimator-panel"
+                >
+                  Need a rough budget guide first? Open estimator
+                </button>
+
+                <div id="estimator-panel" class="estimator-panel" hidden>
+                  <div class="estimator-head">
+                    <label for="calc-area" class="field-label">Approximate area (sq. ft.)</label>
+                    <span id="calc-area-value" class="estimator-area-val tabular-nums">1,250 sq. ft.</span>
+                  </div>
+                  <input
+                    id="calc-area"
+                    type="range"
+                    min="300"
+                    max="4000"
+                    step="50"
+                    value="1250"
+                    class="estimator-range"
+                  />
+
+                  <div class="tier-tabs" role="group" aria-label="Finish quality tier">
+                    <button type="button" class="tier-tab" data-tier="essential">Essential</button>
+                    <button type="button" class="tier-tab is-active" data-tier="signature">Signature</button>
+                    <button type="button" class="tier-tab" data-tier="luxury">Luxury</button>
+                  </div>
+
+                  <div class="estimator-result">
+                    <div>
+                      <div id="calc-range-output" class="estimator-price tabular-nums">₹18.8L – ₹25.6L</div>
+                      <div id="calc-rate-output" class="estimator-sub tabular-nums">
+                        ₹1,500 – ₹2,050 / sq. ft. · full-home turnkey guide
+                      </div>
+                    </div>
+                    <button type="button" id="apply-estimate-btn" class="btn-outline-accent">
+                      Use in inquiry
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Consultation Request Form / Saved Confirmation -->
+            <div class="contact-card">
+              <div id="inquiry-confirmation" data-testid="inquiry-confirmation" hidden></div>
+
+              <form id="inquiry-form" novalidate>
+                <h3 class="form-title">Request a site visit or quote</h3>
+                <p class="form-sub">
+                  Share basic project details below to prepare a direct WhatsApp brief or
+                  callback request.
+                </p>
+
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="inquiry-name" class="field-label">Full name *</label>
+                    <input
+                      id="inquiry-name"
+                      type="text"
+                      placeholder="e.g. Rajesh Verma"
+                      class="field-input"
+                    />
+                    <p id="err-name" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="inquiry-phone" class="field-label">Mobile number *</label>
+                    <input
+                      id="inquiry-phone"
+                      type="tel"
+                      placeholder="+91 98100 00000"
+                      class="field-input tabular-nums"
+                    />
+                    <p id="err-phone" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="inquiry-property" class="field-label">Property type</label>
+                    <select id="inquiry-property" class="field-input">
+                      <option value="2BHK Apartment">2BHK Apartment</option>
+                      <option value="3BHK Apartment" selected>3BHK Apartment</option>
+                      <option value="4BHK / Penthouse">4BHK / Penthouse</option>
+                      <option value="Independent Villa / Plot">Independent Villa / Plot</option>
+                      <option value="Office / Commercial Space">Office / Commercial Space</option>
+                      <option value="Renovation / Single Room">Renovation / Single Room</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="inquiry-scope" class="field-label">Primary scope</label>
+                    <select id="inquiry-scope" class="field-input">
+                      <option value="Full Home Turnkey Interiors" selected>Full Home Turnkey Interiors</option>
+                      <option value="Modular Kitchen & Wardrobes">Modular Kitchen &amp; Wardrobes</option>
+                      <option value="Living Room & Bedroom Styling">Living Room &amp; Bedroom Styling</option>
+                      <option value="Architectural Planning & 3D Design">Architectural Planning &amp; 3D Design</option>
+                      <option value="Custom Carpentry & False Ceiling">Custom Carpentry &amp; False Ceiling</option>
+                      <option value="Commercial & Office Fit-Out">Commercial &amp; Office Fit-Out</option>
+                      <option value="Home Renovation & Civil Work">Home Renovation &amp; Civil Work</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="inquiry-area" class="field-label">Approx. area in sq. ft. (optional)</label>
+                    <input
+                      id="inquiry-area"
+                      type="text"
+                      inputmode="numeric"
+                      placeholder="e.g. 1450"
+                      class="field-input tabular-nums"
+                    />
+                    <p id="err-area" class="field-error" role="alert" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <span class="field-label">Preferred consultation</span>
+                    <div class="mode-tabs" role="group" aria-label="Preferred consultation mode">
+                      <button type="button" class="mode-tab is-active" data-mode="Site Visit">Site Visit</button>
+                      <button type="button" class="mode-tab" data-mode="Studio Visit">Studio Visit</button>
+                      <button type="button" class="mode-tab" data-mode="Phone Call">Phone Call</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field field-full">
+                  <label for="inquiry-message" class="field-label">Project notes (optional)</label>
+                  <textarea
+                    id="inquiry-message"
+                    rows="3"
+                    placeholder="Society/sector name, possession date, rooms to renovate, or design references..."
+                    class="field-input field-textarea"
+                  ></textarea>
+                </div>
+
+                <div class="form-footer">
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    Prepare Consultation Request
+                  </button>
+                  <span class="form-note">No spam. Opens direct WhatsApp &amp; phone handoff.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Quiet Editorial Footer -->
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <a href="#top" class="footer-wordmark">H F Interior &amp; Architect</a>
+              <p class="footer-address">
+                A-2, Sector-2, Panchsheel Greens 2<br />
+                Greater Noida West, Uttar Pradesh 203207
+              </p>
+              <p class="footer-meta">
+                Established 2007 · Greater Noida West · Noida · Ghaziabad · Delhi NCR
+              </p>
+            </div>
+
+            <div>
+              <h2 class="footer-heading">Navigation</h2>
+              <ul class="footer-links">
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process &amp; Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h2 class="footer-heading">Direct Contact</h2>
+              <ul class="footer-links">
+                <li><a href="tel:+919999026560" class="tabular-nums">+91 99990 26560</a></li>
+                <li>
+                  <a
+                    href="https://wa.me/919999026560?text=Hello%20H%20F%20Interior%20%26%20Architect%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20discuss%20an%20interior%20design%20or%20architecture%20project."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-icon-link"
+                  >
+                    WhatsApp Chat
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://share.google/gnE7pwIpDWx9PaYv7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-icon-link"
+                  >
+                    Google Business Profile &amp; Maps
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© <span id="current-year">2026</span> H F Interior &amp; Architect. All rights reserved.</p>
+            <p>Opens 10:00 AM daily</p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Slim Mobile Quick-Contact Bar -->
+      <div class="mobile-contact-bar" aria-label="Quick contact actions">
+        <a href="tel:+919999026560" class="mobile-bar-btn">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+            ></path>
+          </svg>
+          Call
+        </a>
+        <a
+          href="https://wa.me/919999026560?text=Hello%20H%20F%20Interior%20%26%20Architect%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20discuss%20an%20interior%20design%20or%20architecture%20project."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-bar-btn mobile-bar-primary"
+        >
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          WhatsApp
+        </a>
+        <a
+          href="https://share.google/gnE7pwIpDWx9PaYv7"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-bar-btn"
+        >
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          Directions
+        </a>
+      </div>
+
+      <!-- Accessible Project Lightbox Modal -->
+      <div
+        id="lightbox-backdrop"
+        class="lightbox-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightbox-title"
+        hidden
+      >
+        <div class="lightbox-dialog">
+          <div class="lightbox-media">
+            <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+            <div id="lightbox-nav" class="lightbox-nav">
+              <button type="button" id="lightbox-prev" class="lightbox-arrow" aria-label="Previous project">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button type="button" id="lightbox-next" class="lightbox-arrow" aria-label="Next project">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="lightbox-body">
+            <div>
+              <div class="lightbox-top">
+                <div id="lightbox-meta" class="lightbox-meta tabular-nums"></div>
+                <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close project details">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+
+              <h3 id="lightbox-title" class="lightbox-title"></h3>
+
+              <div class="lightbox-specs tabular-nums">
+                <div>
+                  <span class="spec-label">Area</span>
+                  <span id="lightbox-area" class="spec-value"></span>
+                </div>
+                <div>
+                  <span class="spec-label">Timeline</span>
+                  <span id="lightbox-timeline" class="spec-value"></span>
+                </div>
+                <div>
+                  <span class="spec-label">Year</span>
+                  <span id="lightbox-year" class="spec-value"></span>
+                </div>
+              </div>
+
+              <p id="lightbox-summary" class="lightbox-summary"></p>
+
+              <div class="lightbox-block">
+                <h4>Key materials</h4>
+                <p id="lightbox-materials"></p>
+              </div>
+
+              <div class="lightbox-block">
+                <h4>Included scope</h4>
+                <ul id="lightbox-deliverables" class="deliverables-list"></ul>
+              </div>
+            </div>
+
+            <div class="lightbox-actions">
+              <button type="button" id="lightbox-enquire" class="btn btn-primary btn-block">
+                Enquire About Similar Space
+              </button>
+              <a
+                id="lightbox-whatsapp"
+                href="https://wa.me/919999026560"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-block"
+              >
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Ask on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js" defer></script>
   </body>
 </html>
