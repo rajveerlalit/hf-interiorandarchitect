@@ -1,6 +1,7 @@
 import { ArrowUpRight, Phone } from 'lucide-react';
 import { BUSINESS_INFO, HERO_IMAGE } from '../data/studioData';
 import { ResilientImage } from './ResilientImage';
+import { BUNDLED_HERO_IMAGE } from './studioImages';
 
 interface HeroProps {
   onBookConsultation: () => void;
@@ -71,7 +72,7 @@ export function Hero({ onBookConsultation }: HeroProps) {
           <div className="lg:col-span-7 flex">
             <div className="w-full relative aspect-[16/10] lg:aspect-auto lg:min-h-[460px] overflow-hidden bg-[#EFECE6]">
               <ResilientImage
-                src={HERO_IMAGE.src}
+                src={BUNDLED_HERO_IMAGE}
                 alt={HERO_IMAGE.alt}
                 fallbackTitle="H F Interior & Architect"
                 loading="eager"

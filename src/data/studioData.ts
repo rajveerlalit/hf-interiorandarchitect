@@ -66,7 +66,7 @@ export const BUSINESS_INFO = {
 } as const;
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_living_room_1798447120400.jpg',
+  src: './src/assets/images/hero_living_room_1798447120400.jpg',
   alt: 'Sunlit contemporary living room designed with fluted walnut paneling, honed travertine table, and soft neutral drapery',
 };
 
@@ -88,7 +88,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 620,
     year: 2025,
     timelineWeeks: 8,
-    image: '/src/assets/images/hero_living_room_1798447120400.jpg',
+    image: './src/assets/images/hero_living_room_1798447120400.jpg',
     alt: 'Double-height contemporary living room with custom fluted walnut media wall and linen sectional sofa',
     summary:
       'A calm, daylight-first living room anchored by a full-height fluted walnut media wall, recessed warm linear lighting, and low-profile upholstered seating.',
@@ -104,7 +104,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 240,
     year: 2025,
     timelineWeeks: 5,
-    image: '/src/assets/images/portfolio_modular_kitchen_1798447122528.jpg',
+    image: './src/assets/images/portfolio_modular_kitchen_1798447122528.jpg',
     alt: 'Handleless matte warm-greige modular kitchen with fluted walnut island and veined marble countertop',
     summary:
       'Handleless modular cabinetry paired with a waterfall veined stone island, built on moisture-resistant BWR carcassing with soft-close European hardware.',
@@ -119,7 +119,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 480,
     year: 2025,
     timelineWeeks: 7,
-    image: '/src/assets/images/portfolio_dining_lounge_1798447122488.jpg',
+    image: './src/assets/images/portfolio_dining_lounge_1798447122488.jpg',
     alt: 'Modern dining salon featuring an eight-seater honed travertine table and backlit fluted glass crockery cabinet',
     summary:
       'Open-plan dining and family lounge anchored by a sculptural stone table, limewash plaster backdrop, and floor-to-ceiling fluted glass crockery storage.',
@@ -134,7 +134,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 360,
     year: 2024,
     timelineWeeks: 6,
-    image: '/src/assets/images/portfolio_master_bedroom_1798447120391.jpg',
+    image: './src/assets/images/portfolio_master_bedroom_1798447120391.jpg',
     alt: 'Serene master bedroom with upholstered bouclé headboard, vertical walnut slats, and recessed ceiling glow',
     summary:
       'Quiet hotel-grade bedroom detailing combining acoustic vertical walnut slats, floating bedside storage, and concealed cove lighting in a gypsum ceiling.',
@@ -149,7 +149,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 1150,
     year: 2025,
     timelineWeeks: 9,
-    image: '/src/assets/images/portfolio_executive_office_1798447122708.jpg',
+    image: './src/assets/images/portfolio_executive_office_1798447122708.jpg',
     alt: 'Minimalist executive conference room with slimline black glass partitions and built-in charcoal shelving library',
     summary:
       'A focused leadership cabin and collaborative studio divided by slimline acoustic glass partitions, dark oak joinery, and integrated sample shelving.',
@@ -164,7 +164,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     areaSqFt: 540,
     year: 2024,
     timelineWeeks: 14,
-    image: '/src/assets/images/portfolio_architectural_elevation_1798447122678.jpg',
+    image: './src/assets/images/portfolio_architectural_elevation_1798447122678.jpg',
     alt: 'Contemporary double-height entrance foyer with travertine cladding, oak floating staircase, and overhead skylight',
     summary:
       'Full architectural entry sequence bringing natural zenithal light down through a skylight onto pale travertine cladding and solid oak floating treads.',

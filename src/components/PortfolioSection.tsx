@@ -14,6 +14,7 @@ import {
   getNextProjectIndex,
 } from '../utils/studioLogic';
 import { ResilientImage } from './ResilientImage';
+import { BUNDLED_PROJECT_IMAGES } from './studioImages';
 
 interface PortfolioSectionProps {
   onEnquireProject: (project: PortfolioProject) => void;
@@ -133,7 +134,7 @@ export function PortfolioSection({ onEnquireProject }: PortfolioSectionProps) {
                     }`}
                   >
                     <ResilientImage
-                      src={project.image}
+                      src={BUNDLED_PROJECT_IMAGES[project.id] ?? project.image}
                       alt={project.alt}
                       fallbackTitle={project.title}
                       className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
@@ -184,7 +185,7 @@ export function PortfolioSection({ onEnquireProject }: PortfolioSectionProps) {
             {/* Media Column */}
             <div className="lg:col-span-7 bg-[#EFECE6] relative min-h-[260px] sm:min-h-[380px] lg:min-h-[540px]">
               <ResilientImage
-                src={activeProject.image}
+                src={BUNDLED_PROJECT_IMAGES[activeProject.id] ?? activeProject.image}
                 alt={activeProject.alt}
                 fallbackTitle={activeProject.title}
                 loading="eager"
